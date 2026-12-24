@@ -32,6 +32,8 @@ SETS = [
     "medicine_dev2",
     "medicine_test",
     "model_test",
+    "final_test",
+    "fresh_test",
 ]
 
 
@@ -111,6 +113,7 @@ def main(
                 "text": answer.text,
                 "notice": answer.notice,
                 "draft": answer.draft,
+                "related": answer.related and [answer.related.title, answer.related.text],
                 "removed": [asdict(s) for s in answer.removed],
                 "sentences": [asdict(s) for s in answer.sentences],
                 "passages": [p.section_id for p in answer.passages],

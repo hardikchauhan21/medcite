@@ -2,7 +2,7 @@ import numpy as np
 import pytest
 
 from medcite.retrieve import Passage
-from medcite.verify import check, gives_dose, parse_citations, split_answer
+from medcite.verify import check, gives_dose, parse_citations, split_answer, without_yes
 
 from .conftest import NotCounter
 
@@ -140,3 +140,8 @@ def test_neighbouring_sentences_can_support_a_claim_together(embedder):
 )
 def test_a_dose_is_recognised(text, expected):
     assert gives_dose(text) is expected
+
+
+def test_a_leading_yes_does_not_count_as_a_claim():
+    assert without_yes("Yes, gout is painful.") == "Gout is painful."
+    assert without_yes("No treatment is needed.") == "No treatment is needed."

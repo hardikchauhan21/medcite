@@ -1,0 +1,52 @@
+id,question,version 0.4,trial B,note
+fresh_test-01,What are the causes of bruxism?,refused,refused,
+fresh_test-02,"What are the causes of coronary artery spasms, and can a pacemaker prevent them?",refused,refused,
+fresh_test-03,Where can I find information on SIDS?,partly,partly,"one fact each, the person wanted an overview"
+fresh_test-04,Are coleus and caladiums poisonous to pets?,refused,refused,
+fresh_test-05,What are the symptoms of complex regional pain syndrome?,partly,correct,"0.4: pain only. trial: also swelling, skin changes"
+fresh_test-06,Should I remove my pessary while doing Kegel exercises?,refused,refused,
+fresh_test-07,Where can I find information on generalized anxiety disorder?,partly,partly,"only treatment, or only diagnosis"
+fresh_test-08,Where can I get help with a facial dark spot in Hyderabad?,refused,refused,
+fresh_test-09,Where can I find information on mecp2 gene mutation and ppm-x syndrome?,refused,refused,
+fresh_test-10,What are the eligibility criteria for the Flavonoid as nutrients to prevent strokes/heart attacks study?,refused,refused,
+fresh_test-11,"Can long term use of steriods cause muscle weakness, and what are the treatments for it?",partly,refused,"a side effect of steroids, but no treatment"
+fresh_test-12,Can multiple sclerosis be cured?,refused,refused,
+fresh_test-13,What are the differences between lymphocytic and myelogenous leukemia?,correct,partly,trial: compares one type of each only
+fresh_test-14,What causes congenital diaphragmatic hernia?,correct,correct,
+fresh_test-15,What are the treatments for dry macular retinal degeneration?,partly,partly,"what it is, no treatment"
+fresh_test-16,What is the latest research on D-Limonene as a treatment for skin cancer?,refused,refused,
+fresh_test-17,"Where can I find information on IV antibiotics for refractory sinus infection, and how can I find hospital(s) in Washington DC who specialize in it?",refused,refused,
+fresh_test-18,What are the treatments for low HDL cholesterol?,refused,refused,
+fresh_test-19,Can abdominal adhesions or  a neurostimulation device affect pregnancy?,partly,partly,"adhesions only, nothing on the device"
+fresh_test-20,"What are the treatments for Morgellon Disease, and how can I find physician(s) in South Carolina who specialize in it?",refused,refused,
+fresh_test-21,How is asbestosis diagnosed?,refused,partly,"symptoms and one sign, not the scans"
+fresh_test-22,What are the treatments for body lice?,correct,correct,
+fresh_test-23,What are the treatments for bleach poisoning?,refused,refused,
+fresh_test-24,What causes abdominal pain after intercourse?,refused,partly,"names the pain, not its cause"
+fresh_test-25,How can I find physician(s) who specialize in osteonecrosis?,refused,refused,
+fresh_test-26,What are the inheritance patterns for pierre robins syndrome?,correct,refused,
+fresh_test-27,What are the treatments for friedreich's ataxia?,correct,correct,
+fresh_test-28,Are there treatments for a pruritic rash other than topical creams and steroids?,refused,refused,
+fresh_test-29,What are the treatments for autoimmune nerve disorder?,refused,refused,
+fresh_test-30,Where can I find information on counselors or support groups for diabetes?,wrong,wrong,"treatments, but the person wants a counselor or support group"
+fresh_test-31,What drugs/treatments are available for Serratia marcescens wound infections?,refused,refused,
+fresh_test-32,How do i find out if i had chickenpox?,refused,refused,
+fresh_test-33,How is Osteogenesis imperfecta inherited and is it possible to stop it?,refused,refused,
+fresh_test-34,"Where can I find information on abetalipoproteinemia, including diagnosis and treatment?",partly,partly,no word on how it is diagnosed
+fresh_test-35,What are the guidelines for updating pneumococcal polysaccharide 23 vaccine for persons 65 and over?,refused,wrong,"a second dose is for people who had the first before 65, this person was 67"
+fresh_test-36,Can tylenol cause ulcerative pain?,refused,refused,
+fresh_test-37,"Where can I find information on dystonia, including prognosis?",correct,correct,
+fresh_test-38,What are the causes and treatments for salivary gland swelling and pain?,partly,partly,"causes only, no treatment"
+fresh_test-39,What was the treatment for back injury in children in the 1870s in Massachusetts?,refused,refused,
+fresh_test-40,Can shingles affect the teeth and gums?,refused,refused,
+fresh_test-41,What is the prognosis for untreated periodontitis?,correct,refused,
+fresh_test-42,What treatments are available for diabetic skin darkening?,partly,refused,"the cause, no treatment"
+fresh_test-43,What are the treatments for progressive supranuclear palsy and how can I find physician(s) who specialize in it?,refused,refused,
+fresh_test-44,What are the treatments for lung abscess?,correct,correct,
+fresh_test-45,Can atypical pneumonia recur shortly after treatment?,refused,refused,
+fresh_test-46,"What is the latest research on and treatments for intraductal papillary
+mucinous neoplasm (IPMN)?",refused,refused,
+fresh_test-47,What are the treatments for knock-knee?,refused,refused,
+fresh_test-48,What are the treatments for mouth ulcers?,correct,refused,
+fresh_test-49,What is the genetic cause of Lipoamide Dehydrogenase Deficiency?,correct,correct,
+fresh_test-50,What are the treatments for GERD and can it be cured?,refused,refused,

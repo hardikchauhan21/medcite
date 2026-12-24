@@ -61,6 +61,7 @@ class AskResponse(BaseModel):
     reason: str | None
     notice: str | None
     searched_for: str | None
+    related: PassageOut | None  # after a refusal, what the pages say about the condition
     timings_ms: dict[str, int]
 
 
@@ -77,7 +78,7 @@ def create_app(pipeline: Pipeline | None = None) -> FastAPI:
         app.state.pipeline = pipeline or build_pipeline()  # load models once, at startup
         yield
 
-    app = FastAPI(title="MedCite", version="0.4.0", lifespan=lifespan)
+    app = FastAPI(title="MedCite", version="0.5.0", lifespan=lifespan)
 
     @app.middleware("http")
     async def log_requests(request: Request, call_next):
@@ -93,7 +94,8 @@ def create_app(pipeline: Pipeline | None = None) -> FastAPI:
     def ask(body: AskRequest, request: Request) -> AskResponse:
         answer = request.app.state.pipeline.ask(body.question)
         fields = asdict(answer) | {
-            "passages": [passage_out(n, p) for n, p in enumerate(answer.passages, start=1)]
+            "related": passage_out(0, answer.related) if answer.related else None,
+            "passages": [passage_out(n, p) for n, p in enumerate(answer.passages, start=1)],
         }
         return AskResponse(**fields)
 

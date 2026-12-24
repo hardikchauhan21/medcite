@@ -10,6 +10,7 @@ The grades are, in `eval/results/liveqa_reading.csv`.
 - Version 0.2 fixes weaknesses that the first evaluation found.
 - Version 0.3 adds US drug labels, because many real questions ask about medicines.
 - Version 0.4 changes the language model from Llama 3.2 3B to Qwen3.5 4B, and removes doses from answers.
+- Version 0.5 keeps two small fixes and rejects three larger changes that did not pass a blind test.
 
 ## What changed, in one table
 
@@ -31,6 +32,41 @@ Answers are counted as correct / partly / wrong / refused. All use Llama 3.2 3B.
 - With samples this small, differences of one or two answers could be chance.
 - `liveqa` helped to find the weaknesses that version 0.2 fixes, so its gain may be flattering. `real_test` is
   the fairer comparison.
+
+## Trying to refuse less (version 0.5)
+
+Version 0.4 refused 25 of 40 messages, so version 0.5 tried to answer more. Trial A told the model to keep both parts of a
+two-part message and to give a general answer when the pages have no exact one. Trial B added a second look by the model:
+"does this answer tell the person what they asked for?" Each trial and version 0.4 answered the same 50 new real messages
+once. The answers were graded in a shuffled order, without showing which version wrote which, by the same AI assistant as before.
+
+| 50 new messages each | Correct | Partly | Wrong | Refused |
+| --- | --- | --- | --- | --- |
+| `final_test`, version 0.4 | 11 | 10 | 2 | 27 |
+| `final_test`, trial A | 13 | 8 | 6 | 23 |
+| `fresh_test`, version 0.4 | 10 | 9 | 1 | 30 |
+| `fresh_test`, trial B | 7 | 9 | 2 | 32 |
+
+- **Both trials were rejected.** Trial A gave three times as many wrong answers. Trial B looked right on the answers of trial A, where
+  the second look stopped 3 of 6 wrong answers and no correct one. On new messages it lost more than it gained.
+- Together these are 100 unseen messages for version 0.4: **21 correct, 19 partly, 3 wrong, 57 refused.** That is the best estimate
+  of how it does on real messages.
+- **A third idea was rejected too:** telling the model the other name of a disease, such as "Pressure Sores (also called decubitus
+  ulcers)". In 25 saved questions it turned no refusal into an answer, and one answer was lost.
+- The rejected code is not in the repository. The answers and grades are, in `eval/results/`.
+
+What version 0.5 keeps:
+
+- **"Yes" and "No" at the start of a sentence are left out when the checker compares.** The metronidazole answer now opens
+  with the sentence that was missing, "No, you should not drink alcohol while taking metronidazole". In 230 saved
+  questions of Qwen that were checked again, no other answer changed. "Yes, hemophilia is a genetic condition" is still removed: here
+  the "Yes" was not the only problem. The checker still rejects as many damaged
+  sentences as before: 4 of 4 numbers, 51 of 61 with "not" and 80 of 83 from the wrong page.
+- **A refusal shows the start of the page about the condition the person named.** For the 57 refused messages, 20 would get such a
+  quote, and 15 of those were about the right condition. The other 5 were too general, such as "Medicines", or
+  wrong, such as a lung disease for "inherited rickets".
+
+The language model gets exactly the same text as in version 0.4, so the numbers above for version 0.4 also hold for version 0.5.
 
 ## Which language model? (version 0.4)
 
@@ -67,7 +103,8 @@ On the 50 questions of `test`, Qwen answers all 30 common ones and refuses 18 of
 toxoplasmosis, narcolepsy and cholesterol are gone.
 
 It also showed a weakness of the checker. "Yes, hemophilia is a genetic condition" was removed as the opposite of
-the page, although it is right. Sentences that open with "Yes" or "No" seem to confuse the entailment model.
+the page, although it is right. Sentences that open with "Yes" or "No" can confuse the entailment model.
+Version 0.5 leaves the word out.
 
 The grades are in `eval/results/model_test_reading.csv`. They come from the same single AI reader as before, who knew
 which model wrote each answer. 40 questions are few.
@@ -87,7 +124,8 @@ from the 1,131 kept sentences in all earlier saved runs.
 | `real_test` | 60 real ones | Reporting only, new in 0.2 |
 | `medicine_dev`, `medicine_dev2` | 30 and 40 real ones that name a medicine | Building version 0.3 |
 | `medicine_test` | 39 fresh real ones that name a medicine | Reporting only, new in 0.3 |
-| `model_test` | 40 fresh real ones | Reporting only, new in 0.4 |
+| `model_test` | 40 fresh real ones | Reporting only in 0.4, practice in 0.5 |
+| `final_test`, `fresh_test` | 50 fresh real ones each | Reporting only, new in 0.5 |
 
 `dev` and `test` were written for this project with help from an AI assistant that could see the list of page
 titles. They are easier than real questions.
@@ -254,7 +292,6 @@ long message takes about 5 seconds of that, and the checks 0.4 seconds.
 
 ## What would help most now
 
-1. A search that finds more. Qwen refuses 25 of 40 new messages, sometimes because the search looked for the wrong thing: for
-   "where can I find information on albinism" it searched for the type of albinism the person has.
-2. Checking sentences that open with "Yes" or "No" without that first word.
-3. A check that the page fits the person's situation and not only the condition or the medicine.
+1. More pages. Of the 57 refused messages, many ask about things the pages do not cover, such as bruxism, knock knees, bleach
+   poisoning or normal thyroid values.
+2. A check that the page fits the person's situation and not only the condition or the medicine.

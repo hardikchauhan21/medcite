@@ -127,6 +127,18 @@ function Result({ result }) {
           <>
             <p>{result.text}</p>
             {result.reason && <p className="reason">Why: {result.reason}.</p>}
+            {result.related && (
+              <div className="related">
+                <p>
+                  The page about{" "}
+                  <a href={result.related.url} target="_blank" rel="noreferrer">
+                    {result.related.title}
+                  </a>{" "}
+                  begins like this:
+                </p>
+                <blockquote>{result.related.text}</blockquote>
+              </div>
+            )}
           </>
         )}
       </section>

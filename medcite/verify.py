@@ -60,6 +60,8 @@ _DOSE = re.compile(
 )
 _FOOD = re.compile(r"\b(?:sodium|salt|cholesterol|caffeine|diet|foods?)\b", re.IGNORECASE)
 
+_YES_NO = re.compile(r"^(?:yes|no),\s+(\w)", re.IGNORECASE)
+
 ORPHAN = "part of a list whose introduction was removed"
 ABOUT_PERSON = "a guess about the person"
 GIVES_DOSE = "gives a dose"
@@ -193,6 +195,14 @@ def names_match(text: str, passage: Passage, medicines: dict[str, set[int]]) -> 
     )
 
 
+def without_yes(text: str) -> str:
+    """ "Yes, hemophilia is genetic" claims that hemophilia is genetic.
+
+    The entailment model reads the "Yes" as a contradiction, so the checks do not see it.
+    """
+    return _YES_NO.sub(lambda m: m[1].upper(), text)
+
+
 def gives_dose(text: str) -> bool:
     return bool(_DOSE.search(text)) and not _FOOD.search(text)
 
@@ -217,7 +227,8 @@ def check(
             owners.append(index)
             # The title goes in front because page sentences often say "it" or "this condition".
             evidence.append(f"{p.title}: {sentence}")
-    vectors = embedder.encode([text for text, _ in parsed] + evidence)
+    claims = [without_yes(text) for text, _ in parsed]
+    vectors = embedder.encode(claims + evidence)
     scores = vectors[: len(parsed)] @ vectors[len(parsed) :].T
     passage_numbers = [numbers(f"{p.title} {p.heading} {p.text}") for p in passages]
 
@@ -264,14 +275,14 @@ def check(
         elif (
             max(best) < COPIED
             and not copied_list(text, closest[:CLOSEST])
-            and contradicted(text, closest[:CLOSEST], entailment)
+            and contradicted(without_yes(text), closest[:CLOSEST], entailment)
         ):
             problem = "the passages say the opposite"
-        elif fair and not backed(text, closest, passages, entailment):
+        elif fair and not backed(without_yes(text), closest, passages, entailment):
             problem = ONLY_TOPIC
 
         if problem in RESCUABLE and len(text.split()) >= 4:  # not for list fragments
-            source = backed_by_pair(text, passages, embedder, entailment)
+            source = backed_by_pair(without_yes(text), passages, embedder, entailment)
             if source in matching and numbers(text) <= passage_numbers[source]:
                 cites = source + 1 in cited
                 checked.append(CheckedSentence(text, [source + 1], best[source], not cites, None))

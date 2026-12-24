@@ -164,6 +164,15 @@ class Store:
         named = self.named_conditions(question)
         return sorted({c for name in named for c in self.names[name] if c < self.first_medicine})
 
+    def introduction(self, question: str) -> int | None:
+        """The first chunk of the page that explains the condition the question names."""
+        for name in self.named_conditions(question):
+            chunks = [c for c in self.names[name] if c < self.first_medicine]
+            for chunk_id, row in sorted(self.get_chunks(chunks).items()) if chunks else []:
+                if row["kind"] == "information" and row["position"] == 0:
+                    return chunk_id
+        return None
+
     def closest(self, chunks: list[int], vector: np.ndarray, limit: int) -> list[int]:
         """The given chunks, the closest in meaning first."""
         ids = np.array(chunks, dtype=np.int64)
@@ -199,8 +208,8 @@ class Store:
         marks = ",".join("?" * len(ids))
         with self._connect() as db:
             rows = db.execute(
-                "SELECT c.id, c.text, c.section_id, s.source, s.url, s.title, s.heading, s.kind "
-                f"FROM chunks c JOIN sections s ON s.id = c.section_id WHERE c.id IN ({marks})",
+                "SELECT c.id, c.text, c.section_id, s.source, s.url, s.title, s.heading, s.kind, "
+                f"c.position FROM chunks c JOIN sections s ON s.id = c.section_id WHERE c.id IN ({marks})",
                 ids,
             ).fetchall()
         return {r["id"]: r for r in rows}

@@ -1,11 +1,13 @@
 """Hybrid retrieval: keyword (BM25), vector and condition-name search, merged by rank."""
 
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 
 from .config import settings
+from .corpus import split_sentences
 from .store import Store
 
 MODES = ("keyword", "vector", "hybrid")
+INTRODUCTION = 3  # sentences
 
 
 @dataclass(frozen=True)
@@ -78,19 +80,29 @@ class Retriever:
             if row["section_id"] in seen or row["text"] in seen:
                 continue
             seen.update((row["section_id"], row["text"]))
-            passages.append(
-                Passage(
-                    chunk_id=chunk_id,
-                    section_id=row["section_id"],
-                    title=row["title"],
-                    heading=row["heading"],
-                    text=row["text"],
-                    source=row["source"],
-                    url=row["url"],
-                    similarity=float(self.store.vectors[chunk_id] @ vector),
-                    is_medicine=chunk_id >= self.store.first_medicine,
-                )
-            )
+            passages.append(self._passage(chunk_id, row, vector))
             if len(passages) == limit:
                 break
         return passages
+
+    def introduction(self, question: str) -> Passage | None:
+        """How the page about the named condition begins, for when there is no direct answer."""
+        chunk_id = self.store.introduction(question)
+        if chunk_id is None:
+            return None
+        row = self.store.get_chunks([chunk_id])[chunk_id]
+        found = self._passage(chunk_id, row, self.embedder.encode([question])[0])
+        return replace(found, text=" ".join(split_sentences(found.text)[:INTRODUCTION]))
+
+    def _passage(self, chunk_id: int, row, vector) -> Passage:
+        return Passage(
+            chunk_id=chunk_id,
+            section_id=row["section_id"],
+            title=row["title"],
+            heading=row["heading"],
+            text=row["text"],
+            source=row["source"],
+            url=row["url"],
+            similarity=float(self.store.vectors[chunk_id] @ vector),
+            is_medicine=chunk_id >= self.store.first_medicine,
+        )

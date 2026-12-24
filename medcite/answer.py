@@ -74,6 +74,7 @@ class Answer:
     reason: str | None = None  # why it refused
     notice: str | None = None
     searched_for: str | None = None  # the short question, when a long message was shortened
+    related: Passage | None = None  # after a refusal: what the pages say about the condition
     timings_ms: dict[str, int] = field(default_factory=dict)
 
 
@@ -145,7 +146,7 @@ class Pipeline:
         # or by opening with something like "Unfortunately, the passages do not say".
         opening = next(iter(split_answer(draft)), "")
         if "NO_ANSWER" in draft or (about_passages(opening) and re.search(r"\bnot\b", opening)):
-            return self._refuse(result, "the passages do not answer the question")
+            return self._refuse(result, "the passages do not answer the question", short)
 
         # Gate 3: keep only sentences that a passage supports, with the citation corrected.
         start = time.perf_counter()
@@ -161,7 +162,8 @@ class Pipeline:
         result.sentences = [s for s in checked if s.problem is None]
         result.removed = [s for s in checked if s.problem is not None]
         if not result.sentences:
-            return self._refuse(result, "the draft answer was not supported by the passages")
+            return self._refuse(result, "the draft answer was not supported by the passages", short)
+
         cited = {n for s in result.sentences for n in s.citations}
         notices = [result.notice] if result.notice else []
         # The model may write "the passages do not say if it has gluten". That sentence is removed,
@@ -185,11 +187,12 @@ class Pipeline:
         )
         return result
 
-    @staticmethod
-    def _refuse(result: Answer, reason: str) -> Answer:
+    def _refuse(self, result: Answer, reason: str, question: str = "") -> Answer:
         result.status = "refused"
         result.reason = reason
         result.text = "I could not find a supported answer to this in the pages I have."
+        # Quoted from the page, not written by the model, so there is nothing to get wrong.
+        result.related = question and self.retriever.introduction(question) or None
         return result
 
 

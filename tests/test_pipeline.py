@@ -49,3 +49,11 @@ def test_emergency_wording_adds_a_notice(pipeline):
 def test_model_can_decline_in_its_own_words(pipeline, llm):
     llm.reply = "Unfortunately, the passages do not say. Gout is caused by uric acid crystals [1]."
     assert pipeline.ask("What causes gout?").status == "refused"
+
+
+def test_a_refusal_quotes_the_page_about_the_named_condition(pipeline, llm):
+    llm.reply = "NO_ANSWER"
+    result = pipeline.ask("Where can I buy a book about head lice?")
+    assert result.status == "refused"
+    assert result.related.title == "Head Lice"
+    assert result.related.text.startswith("Head lice are small insects")

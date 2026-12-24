@@ -12,7 +12,8 @@ says so when the pages do not have the answer.
   wrong citations, and removes sentences no page supports. A small entailment model catches sentences
   that say the opposite of the page.
 - **It refuses.** Off-topic questions stop before the language model is called. For the rest, the
-  model can decline, and an answer that fails every check becomes a refusal.
+  model can decline, and an answer that fails every check becomes a refusal. If the question names a condition, the
+  refusal quotes the start of the page about it.
 - **Search is measured on somebody else's test.** Quality is scored on real questions sent to the US
   National Library of Medicine, with answers graded by the researchers who published the dataset.
 - **It names whose drug label it used, and never gives a dose.** Labels are searched only for the medicines
@@ -37,6 +38,10 @@ Search, on 38 real consumer questions with answers graded by the dataset's autho
 | --- | --- | --- | --- | --- |
 | Llama 3.2 3B, used until version 0.3 | 6 | 11 | 5 | 18 |
 | **Qwen3.5 4B, used now** | 7 | 7 | **1** | 25 |
+
+On 100 more new messages, graded without knowing which version wrote the answer, it gave 21 correct, 19 partly correct and 3
+wrong answers, and refused 57. Two attempts to refuse less were tested on those messages and
+[rejected](docs/evaluation.md#trying-to-refuse-less-version-05), because they gave more wrong answers.
 
 Llama 3.1 8B and Gemma 4 E4B were also tried on practice questions. The 8B model is twice the size and gave four wrong answers out of 20
 where Qwen gave none, so bigger was not better.
@@ -159,7 +164,7 @@ uv run python eval/run_checker.py test     # feeds the checker sentences that ar
 - General information only. It does not give medical advice.
 - The pages were collected before 2019, so newer topics such as COVID-19 are missing and some advice
   may be out of date.
-- The answers are not reliable enough for real patients. On 40 real messages, 1 of the 15 answers was wrong and 7 were only
+- The answers are not reliable enough for real patients. On 100 real messages, 3 of the 43 answers were wrong and 19 were only
   partly right. It refuses more than half of real messages.
 - Each medicine has one label per form, from one US maker. Other makers use different inactive ingredients.
 - It never gives doses.
@@ -175,7 +180,7 @@ The graded questions come from the
 [TREC 2017 LiveQA medical task](https://github.com/abachaa/LiveQA_MedicalTask_TREC2017). That dataset has no licence that allows
 sharing, so its questions are not in this repository, only the scores. `eval/build_liveqa.py` rebuilds the file from
 the original. The real messages in `eval/real_*.jsonl` and
-`eval/medicine_*.jsonl` and `eval/model_test.jsonl` are a sample of
+`eval/medicine_*.jsonl`, `eval/model_test.jsonl`, `eval/final_test.jsonl` and `eval/fresh_test.jsonl` are a sample of
 [MeQSum](https://github.com/abachaa/MeQSum) (CC BY 4.0) by Asma Ben Abacha and Dina Demner-Fushman, "On the
 Summarization of Consumer Health Questions", ACL 2019, with page-title patterns added to the `real_*` files. The entailment model is
 [nli-deberta-v3-xsmall](https://huggingface.co/cross-encoder/nli-deberta-v3-xsmall) (Apache 2.0). The medicine
@@ -183,3 +188,7 @@ pages come from the drug labels that the US Food and Drug Administration publish
 [openFDA](https://open.fda.gov/data/downloads/) (public domain, CC0), as of July 2026. The FDA does not endorse this
 project. No patient records are used. The code is under the MIT licence. The question files
 from MeQSum keep their own licence, CC BY 4.0.
+
+## Credits
+
+Built by [Hardik Chauhan](https://github.com/hardikchauhan21) with help from Claude, an AI assistant by Anthropic.

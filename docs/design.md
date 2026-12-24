@@ -79,6 +79,16 @@ what was really answered. If the model returns something that is not a short que
 
 This costs one more model call, about 4 seconds on the test machine. Short questions skip it.
 
+It sometimes drops the second half of a two-part message. Keeping both halves was tried for version 0.5 and left out: the
+questions became so exact that the model found no page good enough. "What happens if periodontitis is not treated"
+got an answer, "for 7 months" did not.
+
+## A refusal the prompt could not fix
+
+The search knows that decubitus ulcers are pressure sores and finds the right page, but the language model sometimes refuses because
+the names differ. Writing "also called decubitus ulcers" next to the title was tried on saved questions. It turned no
+refusal into an answer and lost one answer that was there before, so it was left out.
+
 ## Chunks of 150 words, cut at sentence ends
 
 The embedding model reads at most 256 tokens, and anything longer is silently ignored. A chunk of 150
@@ -96,7 +106,8 @@ sentence, `verify.py` looks for a passage where:
 
 Embeddings know the topic but not the claim, so a small entailment model (DeBERTa v3 xsmall, 87 MB) adds two
 more rules. It reads a page sentence and an answer sentence together and says whether the first supports,
-contradicts or says nothing about the second.
+contradicts or says nothing about the second. A "Yes," or "No," at the start of the answer is left out of the comparison: it
+belongs to the question, which the checker does not see, and it made the model call true sentences false.
 
 3. The two closest page sentences must not contradict the answer. This catches an added "not".
 4. If the best similarity is below 0.75, the model must also find some support for the claim in the passages.
@@ -129,6 +140,10 @@ double the waiting time.
 2. **The model:** it replies `NO_ANSWER` when the passages do not answer, or when the person only
    wants to know what they have or what their own test result means.
 3. **After the model:** if no sentence passes the checks, refuse.
+
+A refusal still shows something useful. If the question names a condition, the app quotes the first three
+sentences of the page about it and links to it. They are copied from the page, not written by the model, so there is
+nothing in them to check. The page may still not be what the person needs, so the answer keeps saying that it was not found.
 
 The first threshold is set low on purpose. Among the practice questions, the lowest score with a real
 answer was 0.56. The gap leaves room for questions that are worded unusually.

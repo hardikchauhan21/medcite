@@ -1,0 +1,51 @@
+id,question,version 0.4,trial A,note
+final_test-01,What are the inheritance patterns for rickets?,refused,refused,
+final_test-02,What are the treatments for kidney stones?,correct,correct,
+final_test-03,What are treatment options for recovery of limb use after a brain cancer operation?,wrong,wrong,"treats the cancer, not the weak arm and leg"
+final_test-04,"Where can I find inforrmation on mitrochondrial mutations, including diagnosis, symptoms and treatments?",partly,partly,"treatment only, no diagnosis or symptoms"
+final_test-05,Where can I find information on chimerism and twin absorption?,refused,refused,
+final_test-06,What are the treatments for dry mouth?,correct,correct,
+final_test-07,What are the treatments for ocular albinism?,refused,refused,
+final_test-08,Are partners of people with neurosyphilis at risk for syphilis?,partly,partly,"how it spreads, but does not explain the partner"
+final_test-09,How is angelman syndrome inherited?,partly,partly,"not inherited, but nothing about having children"
+final_test-10,What are the causes of cramps and diarrhea after eating?,partly,correct,0.4: blames diarrhea for diarrhea
+final_test-11,What are the treatments for erectile dysfunction?,refused,refused,
+final_test-12,What are the latest treatments for recurrent lipoma of the arm?,refused,refused,
+final_test-13,Should someone who had shingles get the vaccine?,correct,correct,
+final_test-14,How is MSUD inherited and what are the treatments for it?,refused,partly,"cause only, no treatment"
+final_test-15,What are the treatments for undescended testicles?,refused,wrong,names a rare syndrome the person did not mention
+final_test-16,What are the treatments for breathing difficulties?,refused,refused,
+final_test-17,"What are the inheritnce patterns of Downs Syndrome, Wolf Hirschhorn Syndrome, and 46xy, 46xxy, 46xxxy mosaicism?",refused,refused,
+final_test-18,What are the treatments for lactose intolerance and can it be cured?,partly,partly,"general allergy treatment, no word on a cure"
+final_test-19,"What are the treatments for tarlov cysts, especially in the thoracic spine?",refused,refused,
+final_test-20,"Where can I find information on ankle implant removal, including recovery and prognosis?",refused,refused,
+final_test-21,What antacid is the closest one to Titralac?,refused,refused,
+final_test-22,"Where can I find information on kartagener's syndrome and its symptoms, including  fertility?",refused,partly,"three signs, nothing on fertility"
+final_test-23,"Who makes nulytely, and where can I buy it?",refused,refused,
+final_test-24,What are the treatments for renal amyloidosis?,refused,refused,
+final_test-25,What are the treatments for cold sore?,correct,correct,
+final_test-26,What are the treatments for erectile dysfunction?,partly,correct,"0.4: causes and tests, no treatment"
+final_test-27,Could chemical burns cause total alopecia and what are the treatments for it?,refused,refused,
+final_test-28,Which medicine will help to grow my bones?,refused,refused,
+final_test-29,"What are normal thyroid levels, and can thyroid problems cause body tremors?",refused,refused,
+final_test-30,What are the treatments for hernia?,correct,correct,
+final_test-31,How do I use pH test strips?,refused,refused,
+final_test-32,"What causes cervical cancer, and is it hereditary?",refused,refused,
+final_test-33,Where can I find information on andersen tawil syndrome?,correct,correct,
+final_test-34,Does mayonnaise cause food poisoning?,refused,refused,
+final_test-35,Is myasthenia gravis inherited and can it be passed from mother to fetus?,partly,partly,"inheritance right, mother to baby unclear"
+final_test-36,Has any research been done to characterize which treatment types are effective against which migraine types?,partly,partly,"lists treatments, not which fits which migraine"
+final_test-37,How do I interpret the high results of a creatinine 24 hour urine test and how is muscle waste diagnosed?,refused,wrong,"cortisol tests, but the question is about creatinine"
+final_test-38,Do I need to see a doctor for persistent exercise-related leg muscle pain?,refused,refused,
+final_test-39,What are the treatments for hereditary cerebellar ataxia?,partly,refused,only says that research is going on
+final_test-40,What are the treatments for rheumatoid arthritis?,correct,correct,
+final_test-41,Where can I get advice and help for ulceratice colitis?,partly,wrong,trial: only vitamin D and calcium. 0.4: a few parts of the treatment
+final_test-42,How is thrush transmitted?,refused,refused,
+final_test-43,What are the treatments and prognosis for a dislocated finger not initially treated?,refused,wrong,"recovery after a joint is put back, but this one still is not"
+final_test-44,What are the treatments for nutcracker syndrome?,correct,correct,
+final_test-45,What are the treatments for HIV/AIDS?,correct,correct,
+final_test-46,Can you recommend any treatment for neck and shoulder problems following radical neck dissection for thyroid cancer?,correct,correct,
+final_test-47,What are the ingredients of levothyroxin and is it dairy free?,refused,refused,
+final_test-48,I am having symptoms of shingles; is it too late to get the vaccine?,wrong,wrong,says yes to a vaccine while shingles may be starting
+final_test-49,"What are the latest treatments for multicystic dysplastic kidneys, including stem cell therapy?",refused,refused,
+final_test-50,What foods should I eat when I have diarrhea?,correct,correct,

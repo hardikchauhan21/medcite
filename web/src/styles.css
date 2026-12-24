@@ -221,3 +221,9 @@ footer {
 .nowrap {
   white-space: nowrap;
 }
+
+.related blockquote {
+  margin: 0.5rem 0 0;
+  padding-left: 1rem;
+  border-left: 3px solid currentColor;
+}
