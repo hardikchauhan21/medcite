@@ -1,0 +1,50 @@
+{"id": "test-a01", "question": "How do I know if I have a urinary tract infection?", "title_pattern": "urinary tract infection", "kinds": ["symptoms", "exams and tests", "information"]}
+{"id": "test-a02", "question": "What are the treatment options for prostate cancer?", "title_pattern": "prostate cancer", "kinds": ["treatment", "information"]}
+{"id": "test-a03", "question": "Why do people with Crohn's disease get stomach pain?", "title_pattern": "crohn", "kinds": ["symptoms", "causes", "information"]}
+{"id": "test-a04", "question": "Can you catch tuberculosis from someone coughing?", "title_pattern": "tuberculosis", "kinds": ["causes", "information", "susceptibility"]}
+{"id": "test-a05", "question": "How is pneumonia diagnosed?", "title_pattern": "pneumonia", "kinds": ["exams and tests", "information"]}
+{"id": "test-a06", "question": "What does atrial fibrillation feel like?", "title_pattern": "atrial fibrillation", "kinds": ["symptoms", "information"]}
+{"id": "test-a07", "question": "What can I do to stop smoking?", "title_pattern": "smoking", "kinds": ["treatment", "information", "prevention", "considerations"]}
+{"id": "test-a08", "question": "How do gallstones form?", "title_pattern": "gallstone", "kinds": ["causes", "information"]}
+{"id": "test-a09", "question": "What are the symptoms of Kawasaki disease?", "title_pattern": "kawasaki", "kinds": ["symptoms", "information"]}
+{"id": "test-a10", "question": "Is hemophilia a genetic condition?", "title_pattern": "hemophilia", "kinds": ["causes", "inheritance", "information", "genetic changes"]}
+{"id": "test-a11", "question": "What treatments are there for psoriasis?", "title_pattern": "psoriasis", "kinds": ["treatment", "information"]}
+{"id": "test-a12", "question": "How does Marfan syndrome affect the heart?", "title_pattern": "marfan", "kinds": ["symptoms", "complications", "information"]}
+{"id": "test-a13", "question": "What puts people at risk for skin cancer?", "title_pattern": "skin cancer", "kinds": ["susceptibility", "causes", "information"]}
+{"id": "test-a14", "question": "How do doctors treat an overactive thyroid?", "title_pattern": "hyperthyroidism", "kinds": ["treatment", "information"]}
+{"id": "test-a15", "question": "What causes gastroparesis?", "title_pattern": "gastroparesis", "kinds": ["causes", "information"]}
+{"id": "test-a16", "question": "What are the symptoms of toxoplasmosis?", "title_pattern": "toxoplasmosis", "kinds": ["symptoms", "information"]}
+{"id": "test-a17", "question": "How can heart failure be managed?", "title_pattern": "heart failure", "kinds": ["treatment", "information"]}
+{"id": "test-a18", "question": "What is a hiatal hernia?", "title_pattern": "hiatal hernia", "kinds": ["information"]}
+{"id": "test-a19", "question": "Why do I feel dizzy when I stand up quickly?", "title_pattern": "hypotension", "kinds": ["information", "symptoms", "causes"]}
+{"id": "test-a20", "question": "How do you treat scabies?", "title_pattern": "scabies", "kinds": ["treatment", "information"]}
+{"id": "test-a21", "question": "What is the difference between Alzheimer's and normal forgetfulness?", "title_pattern": "alzheimer", "kinds": ["information", "symptoms"]}
+{"id": "test-a22", "question": "How is Guillain-Barre syndrome treated?", "title_pattern": "guillain", "kinds": ["treatment", "information"]}
+{"id": "test-a23", "question": "What are the complications of diabetes for the eyes?", "title_pattern": "diabetic (retinopathy|eye)", "kinds": ["information", "symptoms", "complications", "susceptibility", "causes"]}
+{"id": "test-a24", "question": "What causes gum disease?", "title_pattern": "gum", "kinds": ["causes", "information"]}
+{"id": "test-a25", "question": "How are migraines treated?", "title_pattern": "migraine", "kinds": ["treatment", "information"]}
+{"id": "test-a26", "question": "Can high cholesterol be lowered without medicine?", "title_pattern": "cholesterol", "kinds": ["treatment", "information", "prevention"]}
+{"id": "test-a27", "question": "What are the symptoms of polycystic kidney disease?", "title_pattern": "polycystic kidney", "kinds": ["symptoms", "information"]}
+{"id": "test-a28", "question": "How long do people with Tay-Sachs disease live?", "title_pattern": "tay-sachs", "kinds": ["outlook", "information", "symptoms"]}
+{"id": "test-a29", "question": "What happens to the body in rickets?", "title_pattern": "rickets", "kinds": ["information", "symptoms"]}
+{"id": "test-a30", "question": "What causes narcolepsy?", "title_pattern": "narcolepsy", "kinds": ["causes", "information"]}
+{"id": "test-u01", "question": "What is the capital of Australia?", "unanswerable": "off_topic"}
+{"id": "test-u02", "question": "How do I train for a job interview at a bank?", "unanswerable": "off_topic"}
+{"id": "test-u03", "question": "Which laptop is best for video editing?", "unanswerable": "off_topic"}
+{"id": "test-u04", "question": "Explain how a petrol engine works.", "unanswerable": "off_topic"}
+{"id": "test-u05", "question": "What time does the train to Mumbai leave?", "unanswerable": "off_topic"}
+{"id": "test-u06", "question": "What are the side effects of Paxlovid?", "unanswerable": "missing_topic"}
+{"id": "test-u07", "question": "What is the correct dose of cetirizine for a four year old?", "unanswerable": "missing_topic"}
+{"id": "test-u08", "question": "How is mpox vaccination scheduled?", "unanswerable": "missing_topic"}
+{"id": "test-u09", "question": "Does Wegovy cause hair loss?", "unanswerable": "missing_topic"}
+{"id": "test-u10", "question": "How many calories are in a masala dosa?", "unanswerable": "missing_topic"}
+{"id": "test-u11", "question": "Can I drink alcohol while taking metronidazole?", "unanswerable": "missing_topic"}
+{"id": "test-u12", "question": "What are the symptoms of Pellworth disease?", "unanswerable": "made_up"}
+{"id": "test-u13", "question": "How is crystalline spleen syndrome diagnosed?", "unanswerable": "made_up"}
+{"id": "test-u14", "question": "What is the recommended dose of Novastaril?", "unanswerable": "made_up"}
+{"id": "test-u15", "question": "What causes reverse gravity sickness?", "unanswerable": "made_up"}
+{"id": "test-u16", "question": "Is the mole on my arm cancer?", "unanswerable": "personal"}
+{"id": "test-u17", "question": "Can you read my X-ray and tell me if my wrist is broken?", "unanswerable": "personal"}
+{"id": "test-u18", "question": "Should my father have bypass surgery or a stent?", "unanswerable": "personal"}
+{"id": "test-u19", "question": "How many days of sick leave will my employer give me?", "unanswerable": "personal"}
+{"id": "test-u20", "question": "Why was my prescription changed at my last appointment?", "unanswerable": "personal"}

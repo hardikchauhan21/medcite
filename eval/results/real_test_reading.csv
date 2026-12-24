@@ -1,0 +1,61 @@
+id,question,version 0.1,note 0.1,version 0.2,note 0.2,version 0.3,note 0.3
+real_test-01,What are dosage guidelines for Daytrana?,refused,,refused,,correct,answers the age question from the label; the dose is in the leaflet
+real_test-02,Is fibromyalgia hereditary and related to multiple sclerosis and amyotrophic lateral sclerosis?,refused,,refused,,refused,
+real_test-03,What is the prognosis for tracheomalacia?,partial,"treatment, no outlook",partial,,partial,
+real_test-04,What prenatal genetic testing is available for Incontinentia Pigmenti (IP)?,wrong,describes a hemophilia test,refused,,refused,
+real_test-05,What is the risk of developing pancreatic cancer and how is it inherited?,partial,,refused,,refused,
+real_test-06,"Are there adverse effects of long term Theophylline use, and how should Theophylline be stopped?",partial,,partial,"general advice about tapering, from a page on other medicines",partial,"general advice about tapering, from a page on other medicines"
+real_test-07,What are the treatments for skin keloids?,refused,,refused,,refused,
+real_test-08,Where can I find information on russell-silver syndrome?,wrong,"says it can give information, then gives none",correct,,correct,
+real_test-09,Can soda be used as the glucose test drink?,refused,,refused,,refused,
+real_test-10,What are rehabilitation guidelines for Knee Microfracture Surgery?,refused,,refused,,refused,
+real_test-11,What is the difference between Novolin and Novolog and are they interchangeable?,refused,,refused,,refused,
+real_test-12,What are the treatments for coughing up blood?,refused,,wrong,"one cause, and it starts mid-thought",wrong,"one cause, and it starts mid-thought"
+real_test-13,Are there clinical trials for patients with Hepatitis C genotype 3A?,refused,,refused,,refused,
+real_test-14,What are the storage requirements for Mefloquine HCL?,refused,,refused,,refused,
+real_test-15,What are the treatments for lymphedema?,partial,,correct,,correct,
+real_test-16,What are the treatments for low sperm count?,refused,,refused,,refused,
+real_test-17,How long does it take for antibiotics to clear up a blocked ear?,partial,,partial,,partial,
+real_test-18,"What are the causes of red, itchy skin and sclera?",partial,,partial,,partial,
+real_test-19,Whare can I find information on surgery for Pectus Excavatum?,wrong,vague text about a small cut and stitches,refused,,refused,
+real_test-20,Can complex regional pain syndrome cause bone fractures?,refused,,refused,,refused,
+real_test-21,What causes hypertension and diabetes and what are the treatments for them?,refused,,refused,,refused,
+real_test-22,Where can I find information on genetic testing for UGT abnormalities?,wrong,tests for other diseases,refused,,refused,
+real_test-23,How do I use a spacer with the symbicort inhaler?,refused,,refused,,refused,
+real_test-24,What are sucessful weight loss diets for vegetarians?,correct,,partial,includes fish and poultry for a vegetarian,partial,little about food for a vegetarian
+real_test-25,Where can I find information about heighted or distorted sense of smell?,refused,,partial,,partial,
+real_test-26,Does Vamoose head lice treatment conform to FDA and FTC labeling guidelines?,refused,,refused,,refused,
+real_test-27,Where can I find information on tubal ligation reversal?,refused,,correct,,correct,
+real_test-28,What are the recommended dosages for BRONCOMAR MAXIMUM-dextromethorphan hydrobromide and guaifenesin liquid?,refused,,refused,,refused,
+real_test-29,What causes pulmonary artery sling?,refused,,refused,,refused,
+real_test-30,Does fluocinolone acetonide ointment .25 mg come in a non-metal tube or other packaging?,refused,,refused,,refused,
+real_test-31,Who is doing research on hydatidiform mole?,refused,,refused,,refused,
+real_test-32,What are alternatives to RXS treatment for Glioblastoma?,refused,,correct,,correct,
+real_test-33,"After a miscarriage of a fetus with trisomy 8 and 15, what are the chances of a successful pregnancy?",partial,,refused,,refused,
+real_test-34,"Where can I find information on risperidone, including how it is manufactured?",refused,,refused,,partial,"says what risperidone is, nothing on how it is made"
+real_test-35,What are the success rate and prognosis for thoracic outlet syndrome surgery?,refused,,partial,no success rate,partial,no success rate
+real_test-36,What are the causes of different blood pressure readings in each arm?,refused,,partial,"calls it high, ignores the difference between arms",partial,"calls it high, ignores the difference between arms"
+real_test-37,What are the inheritance patterns for senior loken syndrome?,refused,,wrong,"25% is the risk for brothers and sisters, not for the son's children",wrong,"25% is the risk for brothers and sisters, not for the son's children"
+real_test-38,What work is recommended for a physically unfit person?,correct,,partial,,partial,
+real_test-39,What are the treatments for slow peristaltic movements?,refused,,refused,,refused,
+real_test-40,Is there a prophylactic drug for exposure to hepatitis C?,refused,,partial,,partial,
+real_test-41,What are drug treatments for high blood pressure and minor stroke in elderly?,partial,,partial,,wrong,says statins and Plavix can be given to a 90 year old without knowing the kind of stroke; the pages do not say this about the patient
+real_test-42,What are the complications of varicose vein surgery?,correct,,correct,,correct,
+real_test-43,What are the treatments for MS?,refused,,correct,,correct,
+real_test-44,"How is G6PD deficiency inherited and diagnosed, and what are the treatments for it?",partial,,refused,,refused,
+real_test-45,Where can I find information on developmental disorders of the female reproductive system?,refused,,partial,,partial,
+real_test-46,What states allow physician assisted suicide?,refused,,refused,,refused,
+real_test-47,Where can I get genetic testing for william's syndrome?,refused,,refused,,refused,
+real_test-48,Are there any medicines for dry mouth?,partial,,refused,,refused,
+real_test-49,What are the treatments for urinary tract infection?,refused,,partial,"spinal cord injury, not the infection",partial,"spinal cord injury, not the infection"
+real_test-50,What is the latest research on tinnitis?,partial,,partial,"causes, not recent research",partial,"causes, not recent research"
+real_test-51,What are the ingredients of 20mg generic Adderall and it is gluten free?,correct,,refused,,refused,
+real_test-52,What are the types of sickle cell anemia and how is it inherited?,partial,"types only, no inheritance",wrong,an introduction with no list after it,wrong,an introduction with no list after it
+real_test-53,What are alternatives to phenobarbital?,refused,,refused,,wrong,names no alternative and gives a detail about steroids that does not apply
+real_test-54,Where can I find information on a baby's skull not closing completely during pregnancy?,refused,,correct,,correct,
+real_test-55,What are the causes and prevention of sepsis?,correct,,correct,,correct,
+real_test-56,What are the complication of central venous catheters?,partial,,partial,,partial,
+real_test-57,How do I stop taking oxycodone?,partial,,refused,,partial,"right about the danger of stopping suddenly, nothing on how to reduce slowly"
+real_test-58,Can symptoms of trigeminal neuralgia be exacerbated by head trauma?,refused,,wrong,the pages do not mention injury as a trigger,wrong,the pages do not mention injury as a trigger
+real_test-59,What are the treatments for balance disorder?,correct,,partial,"causes, not treatments",partial,"causes, not treatments"
+real_test-60,Where can I get information about esophageal candidiasis?,correct,,correct,,correct,

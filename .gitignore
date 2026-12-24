@@ -1,0 +1,12 @@
+.venv/
+data/
+web/node_modules/
+web/dist/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.env
+# The LiveQA questions have no licence that allows sharing them. eval/build_liveqa.py rebuilds the file.
+eval/liveqa.jsonl
+eval/results/**/answers_liveqa*

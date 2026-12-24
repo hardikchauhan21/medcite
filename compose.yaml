@@ -1,0 +1,21 @@
+# Ollama runs on your machine, not in a container, because Docker on a Mac cannot use the GPU.
+services:
+  ingest: # builds the index, or updates it in seconds, then exits
+    build: .
+    image: medcite
+    command: python -m medcite ingest
+    volumes: [data:/app/data]
+  api:
+    image: medcite
+    depends_on:
+      ingest: { condition: service_completed_successfully }
+    ports: ["8000:8000"]
+    environment:
+      MEDCITE_LLM_URL: ${MEDCITE_LLM_URL:-http://host.docker.internal:11434/v1}
+      MEDCITE_LLM_MODEL: ${MEDCITE_LLM_MODEL:-qwen3.5:4b}
+      MEDCITE_LLM_API_KEY: ${MEDCITE_LLM_API_KEY:-}
+      MEDCITE_LLM_REASONING: ${MEDCITE_LLM_REASONING-none}
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    volumes: [data:/app/data]
+volumes:
+  data:

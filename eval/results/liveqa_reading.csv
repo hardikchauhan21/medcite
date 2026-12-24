@@ -1,0 +1,39 @@
+id,llama3.2-3b,note_3b,llama3.1-8b,note_8b,"version 0.2, expert summary",note,"version 0.2, message as written",note,"version 0.3, message as written",note
+liveqa-1,refused,,refused,,refused,,refused,,refused,
+liveqa-4,refused,,refused,,wrong,gives the drip treatment for syphilis of the nervous system as the usual one,refused,,refused,
+liveqa-9,refused,,refused,,refused,,refused,,refused,
+liveqa-11,refused,,refused,,partial,,partial,"says smoking is a risk, but plays down second-hand smoke",partial,"says smoking is a risk, but plays down second-hand smoke"
+liveqa-14,refused,,correct,,correct,,correct,,correct,
+liveqa-15,refused,,refused,,refused,,refused,,refused,
+liveqa-21,correct,,correct,,correct,,correct,,correct,
+liveqa-24,refused,,refused,,refused,,refused,,refused,
+liveqa-27,correct,,refused,,partial,,correct,,correct,
+liveqa-31,correct,,correct,,correct,,refused,,refused,
+liveqa-36,refused,,correct,,correct,,correct,,correct,
+liveqa-37,refused,,refused,,correct,,partial,,partial,
+liveqa-38,correct,,correct,,correct,,correct,,correct,
+liveqa-49,refused,,refused,,refused,,refused,,refused,
+liveqa-51,correct,,wrong,never answers whether it comes back,correct,,partial,,partial,
+liveqa-53,refused,,refused,,refused,,refused,,refused,
+liveqa-58,correct,,correct,,correct,,correct,,correct,
+liveqa-59,refused,,correct,,correct,,correct,,correct,
+liveqa-63,correct,,correct,,partial,,partial,,partial,
+liveqa-69,wrong,"says CT may not confirm diverticulitis, but the page calls CT the most common test",correct,,wrong,"says CT may not tell them apart, but the page calls CT the most common test",correct,,correct,
+liveqa-70,partial,,partial,,partial,,partial,,partial,
+liveqa-73,partial,,correct,,partial,,partial,,partial,
+liveqa-75,correct,,correct,,correct,,partial,,partial,
+liveqa-79,partial,,partial,opens with allergy advice,partial,,partial,,partial,
+liveqa-80,partial,uses advice about arthritis for unexplained leg pain,partial,,partial,,wrong,gives restless legs medicines for poor circulation,wrong,gives restless legs medicines for poor circulation
+liveqa-81,refused,,partial,adds thyroid cancer risks that were not asked about,partial,,refused,,refused,
+liveqa-82,correct,,correct,,correct,,correct,,correct,
+liveqa-85,refused,,correct,,partial,,wrong,garbled sentence about calcium absorption,wrong,garbled sentence about calcium absorption
+liveqa-86,refused,,refused,,refused,,partial,,partial,
+liveqa-87,partial,,correct,,partial,,partial,,partial,
+liveqa-91,correct,,correct,,correct,,correct,,partial,"turns a label warning into ""can cause stomach ulcers or diabetes"""
+liveqa-95,refused,,refused,,refused,,wrong,repeats the spelling mistake 'lip nodes' and guesses,wrong,repeats the spelling mistake 'lip nodes' and guesses
+liveqa-96,refused,,refused,,refused,,refused,,refused,
+liveqa-97,refused,,refused,,refused,,refused,,refused,
+liveqa-99,correct,,correct,,correct,,correct,,correct,
+liveqa-101,refused,,refused,,refused,,refused,,refused,
+liveqa-102,partial,mixes in a rare genetic form,partial,describes a rare genetic form,partial,,refused,,refused,
+liveqa-103,wrong,"answers about platelets, not white blood cells",wrong,"answers about platelets, not white blood cells",wrong,uses a page about platelets,wrong,uses a page about white matter in the brain,wrong,uses a page about white matter in the brain

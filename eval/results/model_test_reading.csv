@@ -1,0 +1,41 @@
+id,question,llama3.2-3b,note 3b,qwen3.5-4b,note qwen
+model_test-01,Where can I find information on albinism?,refused,,refused,
+model_test-02,"What are the treatments for anxiety, heartburn, and loss of appetite?",refused,,refused,
+model_test-03,What are the latest treatments for Gorlin Goltz syndrome?,refused,,refused,
+model_test-04,Where can I find information on leg swelling and treatments?,correct,,correct,
+model_test-05,Will surgical mesh show up or interfere in a CT scan?,refused,,refused,
+model_test-06,What are the treatments for trichoepithilioma?,wrong,treatment of another skin tumour,correct,
+model_test-07,What clinical trials are available for hepatitis C?,refused,,refused,
+model_test-08,"Can type 2 diabetes cause blurry vision, and what are the treatments for it?",partial,cause but no treatment,partial,cause but no treatment
+model_test-09,How can I find physician(s) who specialize in femoral neuropathy?,wrong,sends a nerve patient to dentists,refused,
+model_test-10,What are the treatments for lichen planus?,correct,,correct,
+model_test-11,How is sgenital cabies treated?,partial,"treats scabies again, nothing on the burned skin",partial,"general advice, little on the burned skin"
+model_test-12,What are the treatments for drop foot?,partial,only therapy for walking,correct,
+model_test-13,What alternatives to amputation are available for blocked leg arteries if the foot is turning black?,correct,,correct,
+model_test-14,What are the treatments for asthma and can it be cured?,partial,"says it has no cure, nothing on which treatments",partial,"says it has no cure, nothing on treatment"
+model_test-15,What are the treatments for psoriasis?,correct,,correct,
+model_test-16,How can I find  rheumatologist(s) who specialize in mixed connective tissue disease in Latin America?,partial,"explains the disease, not where to find a specialist",refused,
+model_test-17,"Where can I find information on leg shortening surgery, including risks, cost, and recovery time?",refused,,refused,
+model_test-18,Where can I find information on diabetes insipidus?,correct,,correct,
+model_test-19,Is low cholesterol genetic?,refused,,refused,
+model_test-20,What are the treatments for congenital hearing loss?,partial,one surgery only,refused,
+model_test-21,What is homeostasis and what are the treatments for hypothermia?,refused,,refused,
+model_test-22,Where can I find a definitive book on diptheria in the United States?,refused,,refused,
+model_test-23,"Where can I find information on Periventricular Heterotopia, including prognosis?",refused,,refused,
+model_test-24,Where can I find information on laser hair removal including long term consequences?,refused,,refused,
+model_test-25,What are the treatments for bleeding gums under dentures?,correct,,wrong,"advice for natural teeth, the person has dentures"
+model_test-26,"What is Nephrotic Syndrome, its causes and cures?",partial,causes are thin,partial,leaves out the causes
+model_test-27,What causes decubitus ulcers?,wrong,gives the causes of a bowel disease for pressure sores,refused,
+model_test-28,Where can I find information on hypotension?,refused,,refused,
+model_test-29,What prescription drugs cause itching skin on legs?,partial,names no medicines,refused,
+model_test-30,How can I find physician(s) or hospital(s) who specialize in pheochromocytomas?,partial,"explains the tumour, not where to find a specialist",partial,"treatment, not where to find a specialist"
+model_test-31,What are the treatments and prognosis for spg11?,wrong,gives the outlook of a cancer for a nerve disease,refused,
+model_test-32,What are symptoms of and complications from Bardet-Biedl syndrome?,refused,,refused,
+model_test-33,Where can I find information on rectal damage caused by anal sex?,wrong,describes injuries the person did not ask about,refused,
+model_test-34,What are the treatments for caustic soda poisoning?,refused,,refused,
+model_test-35,What are the treatments for metastatic malignant melanoma?,refused,,refused,
+model_test-36,What teeth replacements are better for sjogren's: implants or dentures?,partial,"general tooth care, nothing on implants or dentures",refused,
+model_test-37,Can I wash my hair if I have shingles on my head?,refused,,refused,
+model_test-38,What are the medicinal benfitis of American Ginseng?,refused,,refused,
+model_test-39,"Where can I find information on myostatin-related muscular hypertrophy, and how can I find an organization doing research on it?",refused,,partial,"names one website, no research centre"
+model_test-40,What are the treatments and prognosis for a small GIST?,partial,does not say what to do about a 1 cm tumour,partial,does not say what to do about a 1 cm tumour

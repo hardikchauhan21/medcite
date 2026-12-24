@@ -1,0 +1,16 @@
+{
+  "questions": 40,
+  "refused_by_group": {
+    "answerable": "25/40"
+  },
+  "refusal_reasons": {
+    "the passages do not answer the question": 24,
+    "no relevant passage found": 1
+  },
+  "sentences_kept": 34,
+  "citations_corrected": 1,
+  "sentences_removed": {
+    "on the same topic, but the passages do not say it": 2,
+    "names a medicine or ingredient that the passage does not": 1
+  }
+}

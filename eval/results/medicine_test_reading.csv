@@ -1,0 +1,40 @@
+id,question,version 0.2,note 0.2,version 0.3,note 0.3
+medicine_test-01,Is there a link between methadone and COPD?,refused,,refused,
+medicine_test-02,Is there a gradual tapering process when stopping Amlodipine and starting Atenolol?,refused,,refused,
+medicine_test-03,1. Is jock itch curable?,partial,does not say which medicine,partial,does not say which medicine
+medicine_test-04,"Is clonidine safe and recommended for children, particularly a 3-year-old female?",refused,,wrong,"asked about a child, answers about pregnancy"
+medicine_test-05,,refused,,refused,
+medicine_test-06,What is TYSABRI and how does it help with ALS?,refused,,refused,
+medicine_test-07,"Does the product X-OUT WASH-IN TREATMENT- benzoyl peroxide gel contain any of the following: animal, dairy, insect, seafood or human by-products, honey?",refused,,wrong,gives another brand's ingredient list as this product's; the notice names the real label
+medicine_test-08,Is mestinone a known cause of sun sensitivity?,refused,,refused,
+medicine_test-09,What is MALTODEXTRIN?,refused,,refused,
+medicine_test-10,,refused,,wrong,"general advice on alcohol, nothing on ampicillin"
+medicine_test-11,How do I know if the dosage of levothyroxene 50mcg is correct for hypothyroidism?,refused,,refused,
+medicine_test-12,,refused,,partial,"gives the storage temperature, not how long it lasts"
+medicine_test-13,"Can you safely reduce your Metformin dosage from 500mg to a lower dose, and are there alternative medications that can provide similar benefits with less potency?",refused,,refused,
+medicine_test-14,What can be done to improve the adhesive quality of clonidine transdermal patches?,refused,,correct,
+medicine_test-15,Can Rizatriptan cause or contribute to closed or wide angle issues with the eye lens/glacoma?,refused,,refused,
+medicine_test-16,Can symptoms of vitamin B12 deficiency persist even after treatment and normal levels are achieved?,wrong,repeats the treatment the person has already had,partial,"nerve damage can persist, but does not explain a relapse"
+medicine_test-17,Is plaquenil a quinolone drug?,refused,,refused,
+medicine_test-18,Do zolmitriptan tablets and zolmitriptan orally disintegrating tablets contain gluten?,refused,,refused,
+medicine_test-19,What is the typical duration of topical cocaine's dye on the skin?,refused,,refused,
+medicine_test-20,Can over-the-counter medications cause false positive UA (urine) test results for amphetamine?,refused,,refused,
+medicine_test-21,What is Sofosbuvir used to treat?,partial,"says what the drug is for, nothing on trials",partial,"says what the drug is for, nothing on trials"
+medicine_test-22,What is apremilast?,refused,,partial,"says what the drug is, not the ingredients asked for"
+medicine_test-23,What is the relationship between long-term use of Buproprion and cancer incidence?,refused,,refused,
+medicine_test-24,,refused,,partial,names a repackaging company; does not answer about gluten
+medicine_test-25,,refused,,refused,
+medicine_test-26,"What is the reason for denial of a lipoderm patch L,5% script?",refused,,refused,
+medicine_test-27,What are the pros and cons of taking Arimidex (Anastrozole) following lumpectomy and radiation for breast cancer?,partial,"benefits only, no side effects or research",refused,
+medicine_test-28,How long is the shelf life of unopened Atorvastatin stored at room temperature?,refused,,refused,
+medicine_test-29,"What are the differences between proton pump inhibitors (Prilosec, Nexium) and H2 blockers (Zantac, Tagamet)?",partial,one real difference,partial,one real difference; both kinds are also sold without a prescription
+medicine_test-30,Is there a risk of transmission of methotrexate through close contact with body fluids?,refused,,refused,
+medicine_test-31,,refused,,refused,
+medicine_test-32,What is the maximum daily dosage of Metformin?,refused,,refused,
+medicine_test-33,What is the purpose of Letrozole in postmenopausal women with a history of breast cancer?,correct,,correct,
+medicine_test-34,What are the alternatives to hydrocortisone for treating panhypopituitarism?,refused,,refused,
+medicine_test-35,"Have you experienced severe side effects from Tecfedera, such as flushing, swelling of the lips and nose, increased pain, frequent sweating, and cellulitis?",refused,,refused,
+medicine_test-36,What are the treatment options for managing leg cramps in Systemic Lupus?,wrong,"lists lupus medicines, not help for leg cramps",wrong,"lists lupus medicines, not help for leg cramps"
+medicine_test-37,What are the common side effects of Prolia?,refused,,correct,
+medicine_test-38,Are Titanium Dioxide and other inactive ingredients listed on the packaging of Equate or Tylenol Acetaminophen?,refused,,partial,"the list does include titanium dioxide, but the question why is not answered"
+medicine_test-39,Is Diltiazem BVF 120MG still available for dispensing?,refused,,refused,

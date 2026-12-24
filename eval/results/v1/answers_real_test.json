@@ -1,0 +1,17 @@
+{
+  "questions": 60,
+  "refused_by_group": {
+    "answerable": "35/60"
+  },
+  "refusal_reasons": {
+    "the draft answer was not supported by the passages": 6,
+    "the passages do not answer the question": 22,
+    "no relevant passage found": 7
+  },
+  "sentences_kept": 67,
+  "citations_corrected": 37,
+  "sentences_removed": {
+    "not supported by the passages": 29,
+    "number not found in the passages": 5
+  }
+}

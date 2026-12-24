@@ -1,0 +1,20 @@
+{
+  "questions": 60,
+  "refused_by_group": {
+    "answerable": "27/60"
+  },
+  "refusal_reasons": {
+    "the passages do not answer the question": 18,
+    "the draft answer was not supported by the passages": 9
+  },
+  "sentences_kept": 66,
+  "citations_corrected": 19,
+  "sentences_removed": {
+    "not supported by the passages": 4,
+    "the passages say the opposite": 5,
+    "on the same topic, but the passages do not say it": 19,
+    "number not found in the passages": 3,
+    "names a medicine or ingredient that the passage does not": 2,
+    "about the search, not about health": 4
+  }
+}

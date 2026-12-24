@@ -1,0 +1,15 @@
+{
+  "questions": 20,
+  "refused_by_group": {
+    "answerable": "16/20"
+  },
+  "refusal_reasons": {
+    "no relevant passage found": 1,
+    "the passages do not answer the question": 15
+  },
+  "sentences_kept": 12,
+  "citations_corrected": 0,
+  "sentences_removed": {
+    "the passages say the opposite": 1
+  }
+}

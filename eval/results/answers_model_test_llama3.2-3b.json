@@ -1,0 +1,20 @@
+{
+  "questions": 40,
+  "refused_by_group": {
+    "answerable": "18/40"
+  },
+  "refusal_reasons": {
+    "the passages do not answer the question": 13,
+    "the draft answer was not supported by the passages": 4,
+    "no relevant passage found": 1
+  },
+  "sentences_kept": 72,
+  "citations_corrected": 19,
+  "sentences_removed": {
+    "on the same topic, but the passages do not say it": 10,
+    "a guess about the person": 1,
+    "not supported by the passages": 3,
+    "number not found in the passages": 1,
+    "about the search, not about health": 2
+  }
+}

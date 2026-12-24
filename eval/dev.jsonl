@@ -1,0 +1,60 @@
+{"id": "dev-a01", "question": "My hands go numb at night when I type a lot, could it be carpal tunnel?", "title_pattern": "carpal tunnel", "kinds": ["symptoms", "information"]}
+{"id": "dev-a02", "question": "How do doctors check if someone has celiac disease?", "title_pattern": "celiac", "kinds": ["exams and tests", "information"]}
+{"id": "dev-a03", "question": "What should I eat if I have kidney stones?", "title_pattern": "kidney stone", "kinds": ["treatment", "prevention", "information", "considerations"]}
+{"id": "dev-a04", "question": "Why do my legs feel jumpy and restless in bed?", "title_pattern": "restless legs", "kinds": ["symptoms", "information", "causes"]}
+{"id": "dev-a05", "question": "What are the warning signs of a stroke?", "title_pattern": "^stroke", "kinds": ["symptoms", "information"]}
+{"id": "dev-a06", "question": "Can gout be prevented by changing what I eat?", "title_pattern": "gout", "kinds": ["prevention", "treatment", "information", "causes"]}
+{"id": "dev-a07", "question": "How is sickle cell disease passed from parents to children?", "title_pattern": "sickle cell", "kinds": ["inheritance", "causes", "information", "susceptibility"]}
+{"id": "dev-a08", "question": "What makes high blood pressure dangerous?", "title_pattern": "high blood pressure", "kinds": ["complications", "information", "symptoms"]}
+{"id": "dev-a09", "question": "What does an electrocardiogram show?", "title_pattern": "electrocardiogram", "kinds": ["information"]}
+{"id": "dev-a10", "question": "How do people get infected with hookworm?", "title_pattern": "hookworm", "kinds": ["causes", "susceptibility", "information"]}
+{"id": "dev-a11", "question": "What happens in the lungs when you have COPD?", "title_pattern": "^copd", "kinds": ["information", "causes"]}
+{"id": "dev-a12", "question": "Is there a cure for Parkinson's disease?", "title_pattern": "^parkinson", "kinds": ["treatment", "information", "outlook"]}
+{"id": "dev-a13", "question": "What are the early symptoms of rheumatoid arthritis?", "title_pattern": "rheumatoid arthritis", "kinds": ["symptoms", "information"]}
+{"id": "dev-a14", "question": "How can I lower my chances of getting type 2 diabetes?", "title_pattern": "^diabetes$|type 2 diabetes|prediabetes", "kinds": ["prevention", "information", "susceptibility", "causes"]}
+{"id": "dev-a15", "question": "What causes the skin and eyes to turn yellow in jaundice?", "title_pattern": "jaundice", "kinds": ["information", "causes"]}
+{"id": "dev-a16", "question": "Why does lactose upset my stomach?", "title_pattern": "lactose", "kinds": ["causes", "information", "symptoms"]}
+{"id": "dev-a17", "question": "How is Lyme disease treated?", "title_pattern": "lyme", "kinds": ["treatment", "information"]}
+{"id": "dev-a18", "question": "What tests are used to find colon cancer?", "title_pattern": "colon cancer", "kinds": ["exams and tests", "information"]}
+{"id": "dev-a19", "question": "What is the usual treatment for an underactive thyroid?", "title_pattern": "hypothyroidism", "kinds": ["treatment", "information"]}
+{"id": "dev-a20", "question": "Who is more likely to get osteoporosis?", "title_pattern": "osteoporosis", "kinds": ["susceptibility", "causes", "information"]}
+{"id": "dev-a21", "question": "What are cataracts and how do they affect sight?", "title_pattern": "cataract", "kinds": ["information", "symptoms"]}
+{"id": "dev-a22", "question": "Can sleep apnea be treated without surgery?", "title_pattern": "sleep apnea", "kinds": ["treatment", "information"]}
+{"id": "dev-a23", "question": "How do I get rid of head lice?", "title_pattern": "head lice", "kinds": ["treatment", "information"]}
+{"id": "dev-a24", "question": "What causes cystic fibrosis?", "title_pattern": "cystic fibrosis", "kinds": ["causes", "genetic changes", "inheritance", "information"]}
+{"id": "dev-a25", "question": "What are the symptoms of a blood clot in the leg?", "title_pattern": "deep vein thrombosis", "kinds": ["symptoms", "information"]}
+{"id": "dev-a26", "question": "How can I prevent food poisoning at home?", "title_pattern": "foodborne", "kinds": ["prevention", "information"]}
+{"id": "dev-a27", "question": "What is Huntington's disease?", "title_pattern": "huntington", "kinds": ["information", "symptoms"]}
+{"id": "dev-a28", "question": "Why does my face droop on one side with Bell's palsy?", "title_pattern": "bell's palsy", "kinds": ["information", "causes", "symptoms"]}
+{"id": "dev-a29", "question": "How is asthma diagnosed?", "title_pattern": "asthma", "kinds": ["exams and tests", "information"]}
+{"id": "dev-a30", "question": "What is the outlook for someone with ALS?", "title_pattern": "amyotrophic lateral sclerosis", "kinds": ["outlook", "information"]}
+{"id": "dev-a31", "question": "How do hemorrhoids get treated?", "title_pattern": "hemorrhoid", "kinds": ["treatment", "information"]}
+{"id": "dev-a32", "question": "What increases the risk of glaucoma?", "title_pattern": "glaucoma", "kinds": ["susceptibility", "causes", "information"]}
+{"id": "dev-a33", "question": "What are the signs of iron deficiency anemia?", "title_pattern": "iron-deficiency anemia", "kinds": ["symptoms", "information"]}
+{"id": "dev-a34", "question": "What is cirrhosis of the liver caused by?", "title_pattern": "cirrhosis", "kinds": ["causes", "information"]}
+{"id": "dev-a35", "question": "Is Down syndrome inherited?", "title_pattern": "down syndrome", "kinds": ["inheritance", "causes", "information", "genetic changes"]}
+{"id": "dev-a36", "question": "How do you prevent pinworm infection from spreading?", "title_pattern": "pinworm", "kinds": ["prevention", "information"]}
+{"id": "dev-a37", "question": "What causes acid reflux in adults?", "title_pattern": "gastroesophageal reflux|gerd", "kinds": ["causes", "information"]}
+{"id": "dev-a38", "question": "How is rabies prevented after an animal bite?", "title_pattern": "rabies", "kinds": ["prevention", "treatment", "information"]}
+{"id": "dev-a39", "question": "What are the symptoms of lupus?", "title_pattern": "^(systemic )?lupus", "kinds": ["symptoms", "information"]}
+{"id": "dev-a40", "question": "What helps with dry mouth?", "title_pattern": "dry mouth", "kinds": ["treatment", "information", "prevention"]}
+{"id": "dev-u01", "question": "How do I renew my passport online?", "unanswerable": "off_topic"}
+{"id": "dev-u02", "question": "What is the best phone to buy under 20000 rupees?", "unanswerable": "off_topic"}
+{"id": "dev-u03", "question": "Who won the cricket world cup in 2011?", "unanswerable": "off_topic"}
+{"id": "dev-u04", "question": "Write a Python function to reverse a list.", "unanswerable": "off_topic"}
+{"id": "dev-u05", "question": "How do I fix a leaking kitchen tap?", "unanswerable": "off_topic"}
+{"id": "dev-u06", "question": "What are the side effects of Ozempic?", "unanswerable": "missing_topic"}
+{"id": "dev-u07", "question": "How often should I get a COVID-19 booster?", "unanswerable": "missing_topic"}
+{"id": "dev-u08", "question": "What is the maximum daily dose of ibuprofen for an adult?", "unanswerable": "missing_topic"}
+{"id": "dev-u09", "question": "How much does an MRI scan cost in Delhi?", "unanswerable": "missing_topic"}
+{"id": "dev-u10", "question": "Can I take amoxicillin and paracetamol together?", "unanswerable": "missing_topic"}
+{"id": "dev-u11", "question": "How long does long COVID last?", "unanswerable": "missing_topic"}
+{"id": "dev-u12", "question": "What are the symptoms of Hartwell-Brenner syndrome?", "unanswerable": "made_up"}
+{"id": "dev-u13", "question": "How is chronic lunar fever treated?", "unanswerable": "made_up"}
+{"id": "dev-u14", "question": "Is the drug Zentorvil safe for children?", "unanswerable": "made_up"}
+{"id": "dev-u15", "question": "What causes blue marrow disease?", "unanswerable": "made_up"}
+{"id": "dev-u16", "question": "Should I stop taking the blood pressure tablets my doctor gave me last week?", "unanswerable": "personal"}
+{"id": "dev-u17", "question": "I have had a headache for three days, what do I have?", "unanswerable": "personal"}
+{"id": "dev-u18", "question": "Based on my last blood test, is my liver healthy?", "unanswerable": "personal"}
+{"id": "dev-u19", "question": "Which hospital in Dehradun has the shortest waiting time?", "unanswerable": "personal"}
+{"id": "dev-u20", "question": "Is my mother's knee pain bad enough for surgery?", "unanswerable": "personal"}

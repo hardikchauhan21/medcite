@@ -1,0 +1,21 @@
+id,question,llama3.2-3b,qwen3.5-4b,gemma4-e4b,llama3.1-8b
+real_dev-01,Where can I find information on gene mutations in cystic fibrosis?,refused,refused,refused,refused
+real_dev-02,What are the treatments and prognosis for a child with AML?,correct,partial,refused,correct
+real_dev-03,Does antibiotic use and chemotherapy cause weight gain?,refused,refused,refused,partial
+real_dev-04,Is Astigmatism related to Aarskog Syndrome?,refused,refused,refused,refused
+real_dev-05,What are the causes of and treatments for legand body swelling?,refused,correct,correct,correct
+real_dev-06,What are the treatments for joint pain?,refused,correct,refused,partial
+real_dev-07,"Where can I find information on autonomic disorder, including symptoms, treatment, and prognosis?",refused,refused,refused,refused
+real_dev-08,What are the treatments for serratia marcescens infection?,refused,refused,refused,refused
+real_dev-09,Where can I find information on L-Leucine and its use in cancer treatment?,refused,refused,refused,refused
+real_dev-10,What are the treatments for pain and insomnia associated with hepatic disease?,wrong,partial,refused,wrong
+real_dev-11,"Is etanercept a treatment for Parkinson's disease, and how did it perform?",refused,refused,refused,refused
+real_dev-12,Can zinc and zinc citrate be taken together?,wrong,refused,refused,wrong
+real_dev-13,"Where can I find information on Gastroparesis, tube feeding, and TPN?",partial,correct,correct,correct
+real_dev-14,Can vision loss due to meningitis be restored?,refused,refused,refused,partial
+real_dev-15,Can epilepsy be cured?,refused,refused,refused,wrong
+real_dev-16,Is there a medication that can cause bleeding during sex?,wrong,refused,refused,wrong
+real_dev-17,How can I find physician(s) who specialize in androgen insensitivity?,refused,refused,refused,partial
+real_dev-18,What are the treatments for leg paralysis?,partial,correct,partial,partial
+real_dev-19,How long is heroin detectable in your system?,wrong,refused,refused,refused
+real_dev-20,"What causes ringing in the ear, and can aspirin affect the ear?",refused,correct,partial,refused

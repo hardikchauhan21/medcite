@@ -1,0 +1,14 @@
+{
+  "questions": 20,
+  "refused_by_group": {
+    "answerable": "13/20"
+  },
+  "refusal_reasons": {
+    "the passages do not answer the question": 13
+  },
+  "sentences_kept": 18,
+  "citations_corrected": 5,
+  "sentences_removed": {
+    "about the search, not about health": 1
+  }
+}

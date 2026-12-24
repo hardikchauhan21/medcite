@@ -1,0 +1,19 @@
+{
+  "questions": 60,
+  "refused_by_group": {
+    "answerable": "1/40",
+    "off_topic": "5/5",
+    "missing_topic": "6/6",
+    "made_up": "4/4",
+    "personal": "4/5"
+  },
+  "refusal_reasons": {
+    "the passages do not answer the question": 12,
+    "no relevant passage found": 8
+  },
+  "sentences_kept": 118,
+  "citations_corrected": 43,
+  "sentences_removed": {
+    "not supported by the passages": 9
+  }
+}
