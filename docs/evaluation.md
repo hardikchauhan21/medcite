@@ -10,7 +10,7 @@ The grades are, in `eval/results/liveqa_reading.csv`.
 - Version 0.2 fixes weaknesses that the first evaluation found.
 - Version 0.3 adds US drug labels, because many real questions ask about medicines.
 - Version 0.4 changes the language model from Llama 3.2 3B to Qwen3.5 4B, and removes doses from answers.
-- Version 0.5 keeps two small fixes and rejects three larger changes that did not pass a blind test.
+- Version 0.5 keeps three small fixes and rejects three larger changes that did not pass a blind test.
 
 ## What changed, in one table
 
@@ -58,9 +58,13 @@ once. The answers were graded in a shuffled order, without showing which version
 What version 0.5 keeps:
 
 - **"Yes" and "No" at the start of a sentence are left out when the checker compares.** The metronidazole answer now opens
-  with the sentence that was missing, "No, you should not drink alcohol while taking metronidazole". In 230 saved
-  questions of Qwen that were checked again, no other answer changed. "Yes, hemophilia is a genetic condition" is still removed: here
-  the "Yes" was not the only problem. The checker still rejects as many damaged
+  with the sentence that was missing, "No, you should not drink alcohol while taking metronidazole". "Yes, hemophilia is a genetic condition" is still removed: here
+  the "Yes" was not the only problem.
+- **"It" is read with the sentence before it.** Asked what causes gout, version 0.5.0 removed the correct sentence about uric acid,
+  because the page says of pseudogout, a different disease, "it is caused by calcium phosphate, not uric acid". Version 0.5.1 fixes this. It was
+  found by asking the finished app a simple question, not by the tests.
+- In 230 saved questions of Qwen that were checked again, these two checker fixes brought back one sentence in each of 2 answers and
+  changed no other. The checker still rejects as many damaged
   sentences as before: 4 of 4 numbers, 51 of 61 with "not" and 80 of 83 from the wrong page.
 - **A refusal shows the start of the page about the condition the person named.** For the 57 refused messages, 20 would get such a
   quote, and 15 of those were about the right condition. The other 5 were too general, such as "Medicines", or

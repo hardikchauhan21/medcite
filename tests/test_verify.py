@@ -145,3 +145,16 @@ def test_a_dose_is_recognised(text, expected):
 def test_a_leading_yes_does_not_count_as_a_claim():
     assert without_yes("Yes, gout is painful.") == "Gout is painful."
     assert without_yes("No treatment is needed.") == "No treatment is needed."
+
+
+def test_it_is_read_with_the_sentence_before_it(embedder):
+    page = passage("Pseudogout feels like gout. However, it is not caused by uric acid.")
+    seen = []
+
+    class Reader:
+        def judge(self, pairs):
+            seen.extend(unit for unit, _ in pairs)
+            return np.array([[0.0, 1.0, 0.0]] * len(pairs))
+
+    check("Gout is caused by uric acid [1].", [page], embedder, Reader(), 0.1)
+    assert "Pseudogout feels like gout. However, it is not caused by uric acid." in seen

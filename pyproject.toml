@@ -1,6 +1,6 @@
 [project]
 name = "medcite"
-version = "0.5.0"
+version = "0.5.1"
 description = "Cited answers to health questions from NIH pages, with measured retrieval and refusal"
 requires-python = ">=3.11"
 dependencies = [

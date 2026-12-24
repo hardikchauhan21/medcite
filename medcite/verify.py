@@ -124,6 +124,15 @@ def is_item(text: str) -> bool:
     return not text.endswith((".", "!", "?")) or len(text.split()) < 4
 
 
+# "However, it is caused by calcium phosphate, not uric acid" on the page about gout is about
+# pseudogout, which only the sentence before it says.
+_POINTS_BACK = re.compile(
+    r"(?:(?:however|but|instead|unlike this|in contrast),? )?(?:it|this|these|they|that|those)\b|"
+    r"(?:however|but|instead|in contrast)\b",
+    re.IGNORECASE,
+)
+
+
 def about_passages(text: str) -> bool:
     return bool(_ABOUT_PASSAGES.search(text))
 
@@ -222,11 +231,16 @@ def check(
 
     owners: list[int] = []  # which passage each evidence sentence belongs to
     evidence: list[str] = []
+    in_context: list[str] = []  # the same, but with the sentence before it if it needs one
     for index, p in enumerate(passages):
+        before = ""
         for sentence in evidence_units(p.text):
             owners.append(index)
             # The title goes in front because page sentences often say "it" or "this condition".
             evidence.append(f"{p.title}: {sentence}")
+            needs_it = before and _POINTS_BACK.match(sentence)
+            in_context.append(f"{before} {sentence}" if needs_it else evidence[-1])
+            before = sentence
     claims = [without_yes(text) for text, _ in parsed]
     vectors = embedder.encode(claims + evidence)
     scores = vectors[: len(parsed)] @ vectors[len(parsed) :].T
@@ -256,7 +270,8 @@ def check(
         matching = {i for i, p in enumerate(passages) if names_match(text, p, medicines)}
         supporting = right_numbers & matching
         kept = [n for n in cited if n - 1 in supporting]
-        closest = [evidence[i] for i in scores[row].argsort()[::-1][:WIDER]]
+        nearest = scores[row].argsort()[::-1][:WIDER]
+        closest = [evidence[i] for i in nearest]
         fair = supporting and max(best[i] for i in supporting) < CLEAR_MATCH
         problem = None
         if orphan:
@@ -275,7 +290,9 @@ def check(
         elif (
             max(best) < COPIED
             and not copied_list(text, closest[:CLOSEST])
-            and contradicted(without_yes(text), closest[:CLOSEST], entailment)
+            and contradicted(
+                without_yes(text), [in_context[i] for i in nearest[:CLOSEST]], entailment
+            )
         ):
             problem = "the passages say the opposite"
         elif fair and not backed(without_yes(text), closest, passages, entailment):

@@ -109,6 +109,10 @@ more rules. It reads a page sentence and an answer sentence together and says wh
 contradicts or says nothing about the second. A "Yes," or "No," at the start of the answer is left out of the comparison: it
 belongs to the question, which the checker does not see, and it made the model call true sentences false.
 
+A page sentence that opens with "it" or "however" is read together with the sentence before it. The page about gout says
+"Pseudogout is sometimes confused with gout. However, it is caused by calcium phosphate, not uric acid." Alone, the second sentence
+seemed to say that gout is not caused by uric acid.
+
 3. The two closest page sentences must not contradict the answer. This catches an added "not".
 4. If the best similarity is below 0.75, the model must also find some support for the claim in the passages.
    Otherwise the sentence is only on the same topic.

@@ -78,7 +78,7 @@ def create_app(pipeline: Pipeline | None = None) -> FastAPI:
         app.state.pipeline = pipeline or build_pipeline()  # load models once, at startup
         yield
 
-    app = FastAPI(title="MedCite", version="0.5.0", lifespan=lifespan)
+    app = FastAPI(title="MedCite", version="0.5.1", lifespan=lifespan)
 
     @app.middleware("http")
     async def log_requests(request: Request, call_next):
